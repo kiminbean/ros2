@@ -1,0 +1,14 @@
+# MCP server framework
+mcp[cli]>=1.0.0
+
+# ROSA - Robot Operating System Agent
+jpl-rosa>=1.0.0
+
+# LLM backends (choose one or more)
+# ollama via langchain
+langchain-ollama>=0.3.0
+# or OpenAI-compatible
+# langchain-openai>=0.3.0
+
+# ROS2 Python client (usually installed via apt: ros-jazzy-rclpy)
+# rclpy

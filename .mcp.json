@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "ros2-build": {
+      "type": "stdio",
+      "command": "/home/addinedu/ros2/.venv/bin/python",
+      "args": ["tools/ros2_build_mcp.py"],
+      "env": {
+        "ROS_DISTRO": "jazzy",
+        "ROS_WS": "/home/addinedu/ros2"
+      }
+    },
+    "ros2-observe": {
+      "type": "stdio",
+      "command": "/home/addinedu/ros2/.venv/bin/python",
+      "args": ["tools/ros2_observe_mcp.py"],
+      "env": {
+        "ROS_DISTRO": "jazzy",
+        "ROS_WS": "/home/addinedu/ros2"
+      }
+    },
+    "ros2-control": {
+      "type": "stdio",
+      "command": "/home/addinedu/ros2/.venv/bin/python",
+      "args": ["tools/ros2_control_mcp.py"],
+      "env": {
+        "ROS_DISTRO": "jazzy",
+        "ROS_WS": "/home/addinedu/ros2",
+        "ALLOWED_TOPICS": "/cmd_vel,/turtle1/cmd_vel,/robot/enable",
+        "ALLOWED_SERVICES": "/robot/set_mode,/turtle1/set_pen,/reset,/clear,/kill,/spawn",
+        "MAX_LINEAR_X": "0.30",
+        "MAX_ANGULAR_Z": "0.80",
+        "MAX_DURATION_MS": "2000",
+        "MAX_BAG_DURATION_S": "60"
+      }
+    },
+    "rosa-bridge": {
+      "type": "stdio",
+      "command": "/home/addinedu/ros2/.venv/bin/python",
+      "args": ["tools/rosa_bridge_mcp.py"],
+      "env": {
+        "ROS_DISTRO": "jazzy",
+        "ROS_WS": "/home/addinedu/ros2",
+        "ROSA_LLM_TYPE": "ollama",
+        "ROSA_MODEL_NAME": "qwen3:8b",
+        "ROSA_BASE_URL": "http://127.0.0.1:11434"
+      }
+    }
+  }
+}
